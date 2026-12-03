@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "fastapi-backend"
+    metrics_path: /metrics
+    static_configs:
+      # Scrapes FastAPI running locally on port 8000.
+      # If running FastAPI inside Docker Compose, change to ["backend:8000"].
+      - targets: ["host.docker.internal:8000"]

@@ -1,0 +1,30 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "email-validator>=2.4.0",
+    "fastapi>=0.165.0",
+    "prometheus-fastapi-instrumentator>=8.1.0",
+    "psycopg2>=2.9.13",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic>=2.14.4",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "sentry-sdk[fastapi]>=3.0.2",
+    "sqlalchemy>=2.1.9",
+    "uvicorn>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

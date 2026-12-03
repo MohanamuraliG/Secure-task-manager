@@ -1,0 +1,28 @@
+# Environments & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python / Backend
+.venv/
+__pycache__/
+*.py[oc]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Node / Next.js / Frontend
+node_modules/
+.next/
+out/
+.vercel/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# OS / Misc
+.DS_Store
+*.pem
